@@ -43,6 +43,23 @@
 
 <table>
   <tr>
+    <td width="90" align="center">🎮</td>
+    <td>
+      <b><a href="https://github.com/rilker/fps-boost">FPS Boost</a></b>: otimizador de jogos para Windows. Fecha os programas pesados que você escolher e turbina o PC para jogar mais liso.<br/>
+      Modo Jogo com 1 clique · mostra o consumo de cada programa<br/><br/>
+      <img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt="C#" />
+      <img src="https://img.shields.io/badge/.NET%208-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt=".NET 8" />
+      <img src="https://img.shields.io/badge/WPF-0078D4?style=flat-square&logo=windows&logoColor=white" alt="WPF" /><br/><br/>
+      <a href="https://github.com/rilker/fps-boost/releases/latest/download/FPSBoost.exe">
+        <img src="https://img.shields.io/badge/Baixar%20gr%C3%A1tis-Windows%2010%2F11-7c3aed?style=for-the-badge&logo=windows&logoColor=white" alt="Baixar o FPS Boost" />
+      </a>
+      <img src="https://img.shields.io/badge/7%20dias-gr%C3%A1tis-22c55e?style=for-the-badge" alt="7 dias grátis" />
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
     <td width="50%" valign="top">
       <b>⛪ IBAV · Igreja Batista Avivamento</b><br/>
       <sub>Site moderno e responsivo para uma igreja em Mauá (SP).</sub><br/><br/>
