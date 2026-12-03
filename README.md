@@ -1,6 +1,6 @@
 <!-- Texto digitando -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=3B82F6&center=true&vCenter=true&width=600&lines=Ol%C3%A1!+Eu+sou+o+Rilker+%F0%9F%91%8B;Desenvolvedor+Full+Stack+%F0%9F%9A%80;Front-end%3A+HTML+%C2%B7+CSS+%C2%B7+JavaScript;Back-end%3A+C%23+%C2%B7+.NET+%C2%B7+SQL;Docker+%C2%B7+Banco+de+dados+%C2%B7+Desktop" alt="Texto digitando" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=3B82F6&center=true&vCenter=true&width=600&lines=Ol%C3%A1!+Eu+sou+o+Rylker+%F0%9F%91%8B;Desenvolvedor+Full+Stack+%F0%9F%9A%80;Front-end%3A+HTML+%C2%B7+CSS+%C2%B7+JavaScript;Back-end%3A+C%23+%C2%B7+.NET+%C2%B7+SQL;Docker+%C2%B7+Banco+de+dados+%C2%B7+Desktop" alt="Texto digitando" />
 </p>
 
 <p align="center">
@@ -77,4 +77,13 @@
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rilker/rilker/output/github-contribution-grid-snake.svg" />
     <img alt="Cobrinha comendo as contribuições" src="https://raw.githubusercontent.com/rilker/rilker/output/github-contribution-grid-snake.svg" />
   </picture>
+</p>
+
+---
+
+## 📫 Contato
+
+<p align="center">
+  <a href="https://www.instagram.com/ryk_andrade/"><img src="https://img.shields.io/badge/Instagram-@ryk__andrade-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram @ryk_andrade" /></a>
+  <a href="https://github.com/rilker"><img src="https://img.shields.io/badge/GitHub-rilker-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 </p>
