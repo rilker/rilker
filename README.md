@@ -60,6 +60,24 @@
 
 <table>
   <tr>
+    <td width="90" align="center">🌐</td>
+    <td>
+      <b><a href="https://github.com/rilker/sitemaster">SiteMaster</a></b>: transforma qualquer site em um modelo seu, pronto para editar. Captura a página como ela aparece no navegador e compara a cópia com o original.<br/>
+      Captura fiel · Várias páginas · Comparação lado a lado · Código organizado · Exportação em ZIP<br/><br/>
+      <img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt="C#" />
+      <img src="https://img.shields.io/badge/.NET%2010-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt=".NET 10" />
+      <img src="https://img.shields.io/badge/WPF-0078D4?style=flat-square&logo=windows&logoColor=white" alt="WPF" />
+      <img src="https://img.shields.io/badge/WebView2-0078D4?style=flat-square&logo=microsoftedge&logoColor=white" alt="WebView2" /><br/><br/>
+      <a href="https://github.com/rilker/sitemaster/releases/latest/download/SiteMaster.exe">
+        <img src="https://img.shields.io/badge/Baixar%20gr%C3%A1tis-Windows%2010%2F11-6d28d9?style=for-the-badge&logo=windows&logoColor=white" alt="Baixar o SiteMaster" />
+      </a>
+      <img src="https://img.shields.io/badge/7%20dias-gr%C3%A1tis-22c55e?style=for-the-badge" alt="7 dias grátis" />
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
     <td width="50%" valign="top">
       <b>⛪ IBAV · Igreja Batista Avivamento</b><br/>
       <sub>Site moderno e responsivo para uma igreja em Mauá (SP).</sub><br/><br/>
