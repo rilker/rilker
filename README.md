@@ -1,42 +1,80 @@
-Olá, meu nome é Rilker!
+<!-- Banner -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1d4ed8,100:7c3aed&height=180&section=header&text=Rilker%20Andrade&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Desenvolvedor%20Front-end%20%26%20Desktop&descAlignY=58&descSize=18" alt="Rilker Andrade" />
+</p>
 
-Sou um programador Front-End apaixonado por tecnologia e desenvolvimento web. Tenho interesse em criar interfaces modernas, funcionais e responsivas, sempre buscando aprimorar meus conhecimentos e acompanhar as novas tecnologias do mercado.
+<!-- Texto digitando -->
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=3B82F6&center=true&vCenter=true&width=600&lines=Ol%C3%A1!+Eu+sou+o+Rilker+%F0%9F%91%8B;Front-end%3A+HTML+%C2%B7+CSS+%C2%B7+JavaScript+%C2%B7+React;Desktop%3A+C%23+%C2%B7+.NET+%C2%B7+WPF;Criador+do+Limpa+PC+%F0%9F%A7%B9" alt="Texto digitando" />
+</p>
 
-Estou constantemente aprendendo e desenvolvendo minhas habilidades em programação, com o objetivo de crescer profissionalmente e me tornar um desenvolvedor cada vez mais completo.
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=rilker&label=Visitas%20no%20perfil&color=3b82f6&style=flat" alt="Visitas no perfil" />
+  <a href="https://www.instagram.com/ryk_andrade/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <img src="https://img.shields.io/badge/S%C3%A3o%20Paulo-Brasil-22c55e?style=flat" alt="São Paulo, Brasil" />
+</p>
 
-<!-- Cartão de estatísticas de linguagem -->
-<div>
-	<a href="#">
-	<img height="180em" src="https://github-readme-stats.vercel.app/api?username=rilker&show_icons=true&theme=midnight-purple"/>	
- 	<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rilker&layout=compact&langs_count=16&theme=dark"/>
-	
- 	
-	
-</div>
+---
 
-<div style="display: inline_block"><br>
-  <img align="center" alt="Riki-Js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
-  <img align="center" alt="Riki-Ts" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-plain.svg">
-  <img align="center" alt="Riki-React" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg">
-  <img align="center" alt="Riki-HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-  <img align="center" alt="Riki-CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
-  <img align="center" alt="Riki-Python" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
-  <img align="center" alt="Riki-Csharp" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg">
-</div>
-  
-  ##
- 
-<div> 
-  <a href="#" target="_blank"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" target="_blank"></a>
-  <a href="https://www.instagram.com/ryk_andrade/" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank">
- <a href="#" target="_blank"><img src="https://img.shields.io/badge/Twitch-9146FF?style=for-the-badge&logo=twitch&logoColor=white" target="_blank"></a>
- <a href="#" target="_blank"><img src="https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white" target="_blank"></a> 
-  <a href = "#"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-  <a href="#" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a>
-</div>
- 
+## 👨‍💻 Sobre mim
 
-![snake gif](https://github.com/rilker/rilker/blob/output/github-contribution-grid-snake.svg)
+- 🎨 Desenvolvedor **Front-end**, apaixonado por criar interfaces modernas, funcionais e responsivas.
+- 🖥️ Também desenvolvo **aplicativos para Windows** com **C#, .NET e WPF**.
+- 🧹 Criador do **[Limpa PC](https://github.com/rilker/Limpa-pc)**: limpeza de disco, desinstalador pela raiz e monitor de desempenho, tudo em português.
+- 📚 Sempre aprendendo e evoluindo para me tornar um desenvolvedor cada vez mais completo.
 
+---
 
+## 🚀 Projeto em destaque
 
+<table>
+  <tr>
+    <td width="90" align="center">🧹</td>
+    <td>
+      <b><a href="https://github.com/rilker/Limpa-pc">Limpa PC</a></b>: deixe o seu Windows leve e organizado, com segurança.<br/>
+      Limpeza de disco · Desinstalador pela raiz · Monitor de desempenho · Mapa de espaço · Saúde do disco<br/><br/>
+      <a href="https://github.com/rilker/limpa-pc/releases/latest/download/LimpaPC.exe">
+        <img src="https://img.shields.io/badge/Baixar%20gr%C3%A1tis-Windows%2010%2F11-1d4ed8?style=for-the-badge&logo=windows&logoColor=white" alt="Baixar o Limpa PC" />
+      </a>
+      <img src="https://img.shields.io/badge/7%20dias-gr%C3%A1tis-22c55e?style=for-the-badge" alt="7 dias grátis" />
+    </td>
+  </tr>
+</table>
+
+---
+
+## 🛠️ Tecnologias
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,python,cs,dotnet,git,github,vscode,visualstudio&perline=12" alt="Tecnologias" />
+</p>
+
+---
+
+## 📊 Estatísticas
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=rilker&show_icons=true&theme=tokyonight&hide_border=true&locale=pt-br&count_private=true" alt="Estatísticas do GitHub" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rilker&layout=compact&theme=tokyonight&hide_border=true&locale=pt-br&langs_count=8" alt="Linguagens mais usadas" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=rilker&theme=tokyonight&hide_border=true&locale=pt_BR" alt="Sequência de dias programando" />
+</p>
+
+---
+
+## 🐍 Minhas contribuições
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rilker/rilker/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rilker/rilker/output/github-contribution-grid-snake.svg" />
+    <img alt="Cobrinha comendo as contribuições" src="https://raw.githubusercontent.com/rilker/rilker/output/github-contribution-grid-snake.svg" />
+  </picture>
+</p>
+
+<!-- Rodapé -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,100:1d4ed8&height=100&section=footer" alt="" />
+</p>
