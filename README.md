@@ -26,15 +26,15 @@
 
 <table>
   <tr>
-    <td width="90" align="center">🧹</td>
+    <td width="90" align="center">⚡</td>
     <td>
-      <b><a href="https://github.com/rilker/Limpa-pc">Limpa PC</a></b>: aplicativo para Windows que deixa o PC leve e organizado, com segurança.<br/>
-      Limpeza de disco · Desinstalador pela raiz · Monitor de desempenho · Mapa de espaço · Saúde do disco<br/><br/>
+      <b><a href="https://github.com/rilker/turbo-pc">Turbo PC</a></b>: aplicativo para Windows que deixa o PC rápido, limpo e saudável, com segurança.<br/>
+      Limpeza · Desinstalador pela raiz · Desempenho · Disco · Ferramentas de TI · Diagnóstico<br/><br/>
       <img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt="C#" />
       <img src="https://img.shields.io/badge/.NET%208-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt=".NET 8" />
       <img src="https://img.shields.io/badge/WPF-0078D4?style=flat-square&logo=windows&logoColor=white" alt="WPF" /><br/><br/>
-      <a href="https://github.com/rilker/limpa-pc/releases/latest/download/LimpaPC.exe">
-        <img src="https://img.shields.io/badge/Baixar%20gr%C3%A1tis-Windows%2010%2F11-1d4ed8?style=for-the-badge&logo=windows&logoColor=white" alt="Baixar o Limpa PC" />
+      <a href="https://github.com/rilker/turbo-pc/releases/latest/download/TurboPC.exe">
+        <img src="https://img.shields.io/badge/Baixar%20gr%C3%A1tis-Windows%2010%2F11-1d4ed8?style=for-the-badge&logo=windows&logoColor=white" alt="Baixar o Turbo PC" />
       </a>
       <img src="https://img.shields.io/badge/7%20dias-gr%C3%A1tis-22c55e?style=for-the-badge" alt="7 dias grátis" />
     </td>
