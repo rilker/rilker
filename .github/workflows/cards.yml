@@ -1,0 +1,23 @@
+# Gera os cartões de estatísticas do perfil (linguagens, commits, resumo)
+# dentro do próprio repositório, sem depender de serviços externos que vivem fora do ar.
+name: Cartoes do perfil
+
+on:
+  schedule:
+    - cron: "0 3 * * *"   # todo dia às 3h (horário UTC)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  cards:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Gerar os cartões
+        uses: vn7n24fzkq/github-profile-summary-cards@release
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        with:
+          USERNAME: ${{ github.repository_owner }}

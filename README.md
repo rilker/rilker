@@ -54,8 +54,13 @@
 ## 📊 Estatísticas
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=rilker&show_icons=true&theme=tokyonight&hide_border=true&locale=pt-br&count_private=true" alt="Estatísticas do GitHub" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rilker&layout=compact&theme=tokyonight&hide_border=true&locale=pt-br&langs_count=8" alt="Linguagens mais usadas" />
+  <img src="./profile-summary-card-output/tokyonight/0-profile-details.svg" alt="Resumo do perfil" />
+</p>
+
+<p align="center">
+  <img height="170" src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" alt="Repositórios por linguagem" />
+  <img height="170" src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" alt="Linguagens com mais commits" />
+  <img height="170" src="./profile-summary-card-output/tokyonight/3-stats.svg" alt="Estatísticas" />
 </p>
 
 <p align="center">
