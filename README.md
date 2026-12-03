@@ -11,15 +11,15 @@
 
 ---
 
-## 👨‍💻 Sobre mim
+## Sobre mim
 
-- 🚀 Desenvolvedor **Full Stack**: do visual do site até a API e o banco de dados.
-- 🎨 **Front-end:** interfaces modernas, funcionais e responsivas com HTML, CSS e JavaScript.
-- ⚙️ **Back-end:** APIs e sistemas com **C# e .NET**.
-- 🗄️ **Banco de dados:** modelagem e consultas em **SQL**.
-- 🐳 **Docker** para rodar e entregar aplicações em containers.
-- 🖥️ **Desktop:** aplicativos para Windows com **C#, .NET e WPF**.
-- 📚 Sempre aprendendo e evoluindo como desenvolvedor.
+- Desenvolvedor **Full Stack**: do visual do site até a API e o banco de dados.
+- **Front-end:** interfaces modernas, funcionais e responsivas com HTML, CSS e JavaScript.
+- **Back-end:** APIs e sistemas com **C# e .NET**.
+- **Banco de dados:** modelagem e consultas em **SQL**.
+- **Docker** para rodar e entregar aplicações em containers.
+- **Desktop:** aplicativos para Windows com **C#, .NET e WPF**.
+- Sempre aprendendo e evoluindo como desenvolvedor.
 ---
 
 ## 🚀 Projetos
