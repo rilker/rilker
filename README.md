@@ -1,11 +1,11 @@
 <!-- Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1d4ed8,100:7c3aed&height=180&section=header&text=Rilker%20Andrade&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Desenvolvedor%20Front-end%20%26%20Desktop&descAlignY=58&descSize=18" alt="Rilker Andrade" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1d4ed8,100:7c3aed&height=180&section=header&text=Rilker%20Andrade&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Desenvolvedor%20Full%20Stack&descAlignY=58&descSize=18" alt="Rilker Andrade" />
 </p>
 
 <!-- Texto digitando -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=3B82F6&center=true&vCenter=true&width=600&lines=Ol%C3%A1!+Eu+sou+o+Rilker+%F0%9F%91%8B;Front-end%3A+HTML+%C2%B7+CSS+%C2%B7+JavaScript+%C2%B7+React;Desktop%3A+C%23+%C2%B7+.NET+%C2%B7+WPF" alt="Texto digitando" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=3B82F6&center=true&vCenter=true&width=600&lines=Ol%C3%A1!+Eu+sou+o+Rilker+%F0%9F%91%8B;Desenvolvedor+Full+Stack+%F0%9F%9A%80;Front-end%3A+HTML+%C2%B7+CSS+%C2%B7+JavaScript;Back-end%3A+C%23+%C2%B7+.NET+%C2%B7+SQL;Docker+%C2%B7+Banco+de+dados+%C2%B7+Desktop" alt="Texto digitando" />
 </p>
 
 <p align="center">
@@ -18,10 +18,13 @@
 
 ## 👨‍💻 Sobre mim
 
-- 🎨 Desenvolvedor **Front-end**, apaixonado por criar interfaces modernas, funcionais e responsivas.
-- 🖥️ Também desenvolvo **aplicativos para Windows** com **C#, .NET e WPF**.
-- 📚 Sempre aprendendo e evoluindo para me tornar um desenvolvedor cada vez mais completo.
-
+- 🚀 Desenvolvedor **Full Stack**: do visual do site até a API e o banco de dados.
+- 🎨 **Front-end:** interfaces modernas, funcionais e responsivas com HTML, CSS e JavaScript.
+- ⚙️ **Back-end:** APIs e sistemas com **C# e .NET**.
+- 🗄️ **Banco de dados:** modelagem e consultas em **SQL**.
+- 🐳 **Docker** para rodar e entregar aplicações em containers.
+- 🖥️ **Desktop:** aplicativos para Windows com **C#, .NET e WPF**.
+- 📚 Sempre aprendendo e evoluindo como desenvolvedor.
 ---
 
 ## 🚀 Projeto em destaque
@@ -44,10 +47,13 @@
 
 ## 🛠️ Tecnologias
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,python,cs,dotnet,git,github,vscode,visualstudio&perline=12" alt="Tecnologias" />
-</p>
-
+<table align="center">
+  <tr><td align="center"><b>Front-end</b></td><td><img src="https://skillicons.dev/icons?i=html,css,js,ts,react" alt="Front-end" /></td></tr>
+  <tr><td align="center"><b>Back-end</b></td><td><img src="https://skillicons.dev/icons?i=cs,dotnet,python" alt="Back-end" /></td></tr>
+  <tr><td align="center"><b>Banco de dados</b></td><td><img height="40" src="https://img.shields.io/badge/SQL-Banco%20de%20dados-336791?style=for-the-badge" alt="SQL" /></td></tr>
+  <tr><td align="center"><b>DevOps</b></td><td><img src="https://skillicons.dev/icons?i=docker,git,github" alt="DevOps" /></td></tr>
+  <tr><td align="center"><b>Ferramentas</b></td><td><img src="https://skillicons.dev/icons?i=vscode,visualstudio" alt="Ferramentas" /></td></tr>
+</table>
 ---
 
 ## 📊 Estatísticas
