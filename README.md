@@ -5,7 +5,7 @@
 
 <!-- Texto digitando -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=3B82F6&center=true&vCenter=true&width=600&lines=Ol%C3%A1!+Eu+sou+o+Rilker+%F0%9F%91%8B;Front-end%3A+HTML+%C2%B7+CSS+%C2%B7+JavaScript+%C2%B7+React;Desktop%3A+C%23+%C2%B7+.NET+%C2%B7+WPF;Criador+do+Limpa+PC+%F0%9F%A7%B9" alt="Texto digitando" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=3B82F6&center=true&vCenter=true&width=600&lines=Ol%C3%A1!+Eu+sou+o+Rilker+%F0%9F%91%8B;Front-end%3A+HTML+%C2%B7+CSS+%C2%B7+JavaScript+%C2%B7+React;Desktop%3A+C%23+%C2%B7+.NET+%C2%B7+WPF" alt="Texto digitando" />
 </p>
 
 <p align="center">
@@ -20,7 +20,6 @@
 
 - 🎨 Desenvolvedor **Front-end**, apaixonado por criar interfaces modernas, funcionais e responsivas.
 - 🖥️ Também desenvolvo **aplicativos para Windows** com **C#, .NET e WPF**.
-- 🧹 Criador do **[Limpa PC](https://github.com/rilker/Limpa-pc)**: limpeza de disco, desinstalador pela raiz e monitor de desempenho, tudo em português.
 - 📚 Sempre aprendendo e evoluindo para me tornar um desenvolvedor cada vez mais completo.
 
 ---
