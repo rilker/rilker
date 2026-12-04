@@ -96,6 +96,23 @@
 
 <table>
   <tr>
+    <td width="90" align="center">🎓</td>
+    <td>
+      <b><a href="https://github.com/rilker/trilha-dev">Trilha Dev</a></b>: aprenda programação do zero até FullStack, com explicações simples e prática dentro do programa.<br/>
+      Aulas · Perguntas e respostas · Prática de SQL, C#, JavaScript, HTML/CSS e Git · Projeto final<br/><br/>
+      <img src="https://img.shields.io/badge/Electron-47848F?style=flat-square&logo=electron&logoColor=white" alt="Electron" />
+      <img src="https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white" alt="Angular" />
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" /><br/><br/>
+      <a href="https://github.com/rilker/trilha-dev/releases/latest/download/TrilhaDev-Instalador-1.0.0.exe">
+        <img src="https://img.shields.io/badge/Baixar%20gr%C3%A1tis-Windows%2010%2F11-f59e0b?style=for-the-badge" alt="Baixar o Trilha Dev" />
+      </a>
+      <img src="https://img.shields.io/badge/7%20dias-gr%C3%A1tis-22c55e?style=for-the-badge" alt="7 dias grátis" />
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
     <td width="50%" valign="top">
       <b>⛪ IBAV · Igreja Batista Avivamento</b><br/>
       <sub>Site moderno e responsivo para uma igreja em Mauá (SP).</sub><br/><br/>
