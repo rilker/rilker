@@ -26,88 +26,68 @@
 
 <table>
   <tr>
-    <td width="90" align="center">⚡</td>
-    <td>
-      <b><a href="https://github.com/rilker/turbo-pc">Turbo PC</a></b>: aplicativo para Windows que deixa o PC rápido, limpo e saudável, com segurança.<br/>
+    <td width="50%" valign="top">
+<b>⚡ <a href="https://github.com/rilker/turbo-pc">Turbo PC</a></b>: aplicativo para Windows que deixa o PC rápido, limpo e saudável, com segurança.<br/>
       Limpeza · Desinstalador pela raiz · Desempenho · Disco · Ferramentas de TI · Diagnóstico<br/><br/>
       <img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt="C#" />
       <img src="https://img.shields.io/badge/.NET%208-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt=".NET 8" />
       <img src="https://img.shields.io/badge/WPF-0078D4?style=flat-square&logo=windows&logoColor=white" alt="WPF" /><br/><br/>
       <a href="https://github.com/rilker/turbo-pc/releases/latest/download/TurboPC.exe">
-        <img src="https://img.shields.io/badge/Baixar%20gr%C3%A1tis-Windows%2010%2F11-1d4ed8?style=for-the-badge&logo=windows&logoColor=white" alt="Baixar o Turbo PC" />
+      <img src="https://img.shields.io/badge/Baixar%20gr%C3%A1tis-Windows%2010%2F11-1d4ed8?style=for-the-badge&logo=windows&logoColor=white" alt="Baixar o Turbo PC" />
       </a>
       <img src="https://img.shields.io/badge/7%20dias-gr%C3%A1tis-22c55e?style=for-the-badge" alt="7 dias grátis" />
     </td>
-  </tr>
-</table>
-
-<table>
-  <tr>
-    <td width="90" align="center">🎮</td>
-    <td>
-      <b><a href="https://github.com/rilker/fps-boost">FPS Boost</a></b>: otimizador de jogos para Windows. Fecha os programas pesados que você escolher e turbina o PC para jogar mais liso.<br/>
+    <td width="50%" valign="top">
+<b>🎮 <a href="https://github.com/rilker/fps-boost">FPS Boost</a></b>: otimizador de jogos para Windows. Fecha os programas pesados que você escolher e turbina o PC para jogar mais liso.<br/>
       Modo Jogo com 1 clique · mostra o consumo de cada programa<br/><br/>
       <img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt="C#" />
       <img src="https://img.shields.io/badge/.NET%208-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt=".NET 8" />
       <img src="https://img.shields.io/badge/WPF-0078D4?style=flat-square&logo=windows&logoColor=white" alt="WPF" /><br/><br/>
       <a href="https://github.com/rilker/fps-boost/releases/latest/download/FPSBoost.exe">
-        <img src="https://img.shields.io/badge/Baixar%20gr%C3%A1tis-Windows%2010%2F11-7c3aed?style=for-the-badge&logo=windows&logoColor=white" alt="Baixar o FPS Boost" />
+      <img src="https://img.shields.io/badge/Baixar%20gr%C3%A1tis-Windows%2010%2F11-7c3aed?style=for-the-badge&logo=windows&logoColor=white" alt="Baixar o FPS Boost" />
       </a>
       <img src="https://img.shields.io/badge/7%20dias-gr%C3%A1tis-22c55e?style=for-the-badge" alt="7 dias grátis" />
     </td>
   </tr>
-</table>
-
-<table>
   <tr>
-    <td width="90" align="center">🌐</td>
-    <td>
-      <b><a href="https://github.com/rilker/sitemaster">SiteMaster</a></b>: transforma qualquer site em um modelo seu, pronto para editar. Captura a página como ela aparece no navegador e compara a cópia com o original.<br/>
+    <td width="50%" valign="top">
+<b>🌐 <a href="https://github.com/rilker/sitemaster">SiteMaster</a></b>: transforma qualquer site em um modelo seu, pronto para editar. Captura a página como ela aparece no navegador e compara a cópia com o original.<br/>
       Captura fiel · Várias páginas · Comparação lado a lado · Código organizado · Exportação em ZIP<br/><br/>
       <img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt="C#" />
       <img src="https://img.shields.io/badge/.NET%2010-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt=".NET 10" />
       <img src="https://img.shields.io/badge/WPF-0078D4?style=flat-square&logo=windows&logoColor=white" alt="WPF" />
       <img src="https://img.shields.io/badge/WebView2-0078D4?style=flat-square&logo=microsoftedge&logoColor=white" alt="WebView2" /><br/><br/>
       <a href="https://github.com/rilker/sitemaster/releases/latest/download/SiteMaster.exe">
-        <img src="https://img.shields.io/badge/Baixar%20gr%C3%A1tis-Windows%2010%2F11-6d28d9?style=for-the-badge&logo=windows&logoColor=white" alt="Baixar o SiteMaster" />
+      <img src="https://img.shields.io/badge/Baixar%20gr%C3%A1tis-Windows%2010%2F11-6d28d9?style=for-the-badge&logo=windows&logoColor=white" alt="Baixar o SiteMaster" />
       </a>
       <img src="https://img.shields.io/badge/7%20dias-gr%C3%A1tis-22c55e?style=for-the-badge" alt="7 dias grátis" />
     </td>
-  </tr>
-</table>
-
-<table>
-  <tr>
-    <td width="90" align="center">📊</td>
-    <td>
-      <b><a href="https://github.com/rilker/excelmaster">ExcelMaster</a></b>: junta planilhas Excel e CSV, tira os cadastros repetidos e transforma tudo em gráficos, direto no seu computador.<br/>
+    <td width="50%" valign="top">
+<b>📊 <a href="https://github.com/rilker/excelmaster">ExcelMaster</a></b>: junta planilhas Excel e CSV, tira os cadastros repetidos e transforma tudo em gráficos, direto no seu computador.<br/>
       Unir planilhas · Remover duplicidades · Gráficos estilo Power BI · Excel com gráficos e PDF<br/><br/>
       <img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt="C#" />
       <img src="https://img.shields.io/badge/.NET%2010-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt=".NET 10" />
       <img src="https://img.shields.io/badge/WPF-0078D4?style=flat-square&logo=windows&logoColor=white" alt="WPF" />
       <img src="https://img.shields.io/badge/Open%20XML-217346?style=flat-square" alt="Open XML" /><br/><br/>
       <a href="https://github.com/rilker/excelmaster/releases/latest/download/ExcelMaster.exe">
-        <img src="https://img.shields.io/badge/Baixar%20gr%C3%A1tis-Windows%2010%2F11-5b7cfa?style=for-the-badge" alt="Baixar o ExcelMaster" />
+      <img src="https://img.shields.io/badge/Baixar%20gr%C3%A1tis-Windows%2010%2F11-5b7cfa?style=for-the-badge" alt="Baixar o ExcelMaster" />
       </a>
       <img src="https://img.shields.io/badge/7%20dias-gr%C3%A1tis-22c55e?style=for-the-badge" alt="7 dias grátis" />
     </td>
   </tr>
-</table>
-
-<table>
   <tr>
-    <td width="90" align="center">🎓</td>
-    <td>
-      <b><a href="https://github.com/rilker/trilha-dev">Trilha Dev</a></b>: aprenda programação do zero até FullStack, com explicações simples e prática dentro do programa.<br/>
+    <td width="50%" valign="top">
+<b>🎓 <a href="https://github.com/rilker/trilha-dev">Trilha Dev</a></b>: aprenda programação do zero até FullStack, com explicações simples e prática dentro do programa.<br/>
       Aulas · Perguntas e respostas · Prática de SQL, C#, JavaScript, HTML/CSS e Git · Projeto final<br/><br/>
       <img src="https://img.shields.io/badge/Electron-47848F?style=flat-square&logo=electron&logoColor=white" alt="Electron" />
       <img src="https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white" alt="Angular" />
       <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" /><br/><br/>
       <a href="https://github.com/rilker/trilha-dev/releases/latest/download/TrilhaDev-Instalador-1.0.0.exe">
-        <img src="https://img.shields.io/badge/Baixar%20gr%C3%A1tis-Windows%2010%2F11-f59e0b?style=for-the-badge" alt="Baixar o Trilha Dev" />
+      <img src="https://img.shields.io/badge/Baixar%20gr%C3%A1tis-Windows%2010%2F11-f59e0b?style=for-the-badge" alt="Baixar o Trilha Dev" />
       </a>
       <img src="https://img.shields.io/badge/7%20dias-gr%C3%A1tis-22c55e?style=for-the-badge" alt="7 dias grátis" />
     </td>
+    <td width="50%"></td>
   </tr>
 </table>
 
