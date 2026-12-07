@@ -87,7 +87,19 @@
       </a>
       <img src="https://img.shields.io/badge/7%20dias-gr%C3%A1tis-22c55e?style=for-the-badge" alt="7 dias grátis" />
     </td>
-    <td width="50%"></td>
+    <td width="50%" valign="top">
+<b>🎬 <a href="https://github.com/rilker/editormaster">EditorMaster</a></b>: editor de vídeo com legenda automática sincronizada com a fala e edição por IA, direto no seu computador.<br/>
+      Legendas estilosas · Narração do ElevenLabs · Corte de silêncios · Zoom · 16:9 e 9:16 · Skills de edição com IA<br/><br/>
+      <img src="https://img.shields.io/badge/Electron-47848F?style=flat-square&logo=electron&logoColor=white" alt="Electron" />
+      <img src="https://img.shields.io/badge/React-149ECA?style=flat-square&logo=react&logoColor=white" alt="React" />
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+      <img src="https://img.shields.io/badge/FFmpeg-007808?style=flat-square&logo=ffmpeg&logoColor=white" alt="FFmpeg" />
+      <img src="https://img.shields.io/badge/IA%20local-Whisper%20%C2%B7%20Qwen3-8b5cf6?style=flat-square" alt="IA local: Whisper e Qwen3" /><br/><br/>
+      <a href="https://github.com/rilker/editormaster/releases/latest/download/EditorMaster-Instalador.exe">
+      <img src="https://img.shields.io/badge/Baixar%20gr%C3%A1tis-Windows%2010%2F11-db2777?style=for-the-badge" alt="Baixar o EditorMaster" />
+      </a>
+      <img src="https://img.shields.io/badge/7%20dias-gr%C3%A1tis-22c55e?style=for-the-badge" alt="7 dias grátis" />
+    </td>
   </tr>
 </table>
 
