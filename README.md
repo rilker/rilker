@@ -101,6 +101,21 @@
       <img src="https://img.shields.io/badge/7%20dias-gr%C3%A1tis-22c55e?style=for-the-badge" alt="7 dias grátis" />
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+<b>🧊 <a href="https://github.com/rilker/modelo3d-master">Modelo3D Master</a></b>: transforma fotos em modelos 3D coloridos para impressão 3D e jogos, com IA no seu computador.<br/>
+      Foto → 3D colorido · STL e 3MF para imprimir · GLB e OBJ para jogos · Esculpir à mão · Litofania e chaveiro<br/><br/>
+      <img src="https://img.shields.io/badge/Electron-47848F?style=flat-square&logo=electron&logoColor=white" alt="Electron" />
+      <img src="https://img.shields.io/badge/React-149ECA?style=flat-square&logo=react&logoColor=white" alt="React" />
+      <img src="https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white" alt="Three.js" />
+      <img src="https://img.shields.io/badge/IA%20local-TripoSR%20%C2%B7%20ONNX-14b8a6?style=flat-square" alt="IA local: TripoSR e ONNX" /><br/><br/>
+      <a href="https://github.com/rilker/modelo3d-master/releases/latest/download/Modelo3D-Master-Instalador.exe">
+      <img src="https://img.shields.io/badge/Baixar%20gr%C3%A1tis-Windows%2010%2F11-0f9f8f?style=for-the-badge" alt="Baixar o Modelo3D Master" />
+      </a>
+      <img src="https://img.shields.io/badge/7%20dias-gr%C3%A1tis-22c55e?style=for-the-badge" alt="7 dias grátis" />
+    </td>
+    <td width="50%" valign="top"></td>
+  </tr>
 </table>
 
 ---
