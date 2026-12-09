@@ -5,7 +5,8 @@
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=rilker&label=Visitas%20no%20perfil&color=3b82f6&style=flat" alt="Visitas no perfil" />
-  <a href="https://www.instagram.com/rylker_andrade/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <a href="https://www.instagram.com/rylker_andrade/"><img src="https://img.shields.io/badge/rylker__andrade-E4405F?style=flat&logo=instagram&logoColor=white" alt="Instagram rylker_andrade" /></a>
+  <a href="https://www.instagram.com/devmaster_x/"><img src="https://img.shields.io/badge/devmaster__x-E4405F?style=flat&logo=instagram&logoColor=white" alt="Instagram devmaster_x" /></a>
   <img src="https://img.shields.io/badge/S%C3%A3o%20Paulo-Brasil-22c55e?style=flat" alt="São Paulo, Brasil" />
 </p>
 
