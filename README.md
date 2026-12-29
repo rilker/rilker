@@ -22,18 +22,6 @@
 - Sempre aprendendo e evoluindo como desenvolvedor.
 ---
 
-## 🚀 Projetos
-
-Todos os meus programas para Windows, com download e teste grátis, estão no meu site:
-
-<p align="center">
-  <a href="https://devmaster-sites.web.app">
-    <img src="https://img.shields.io/badge/Conhe%C3%A7a%20meu%20site-devmaster--sites-8b5cf6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Conheça o site devmaster-sites.web.app" />
-  </a>
-</p>
-
----
-
 ## 🛠️ Tecnologias
 
 <table align="center">
