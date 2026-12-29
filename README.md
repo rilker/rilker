@@ -27,9 +27,6 @@
 Todos os meus programas para Windows, com download e teste grátis, estão no meu site:
 
 <p align="center">
-  <a href="https://devmaster-220fe.web.app/#programas">
-    <img src="https://img.shields.io/badge/Ver%20meus%20programas-devmaster-3b82f6?style=for-the-badge&logo=windows&logoColor=white" alt="Ver meus programas no site" />
-  </a>
   <a href="https://devmaster-sites.web.app">
     <img src="https://img.shields.io/badge/Conhe%C3%A7a%20meu%20site-devmaster--sites-8b5cf6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Conheça o site devmaster-sites.web.app" />
   </a>
